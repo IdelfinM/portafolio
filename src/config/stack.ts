@@ -8,12 +8,12 @@ export const stackGroups: { label: { es: string; en: string }; icon: IconName; i
   {
     label: { es: 'Backend', en: 'Backend' },
     icon: 'server',
-    items: ['PHP 8.4', 'Laravel 12/13', 'Sanctum', 'C# / .NET 10', 'ASP.NET Core', 'EF Core', 'Node.js'],
+    items: ['PHP 8.4', 'Laravel 12/13', 'Sanctum', 'C# / .NET 10', 'ASP.NET Core', 'EF Core', 'Node.js', 'Claude API'],
   },
   {
     label: { es: 'Frontend', en: 'Frontend' },
     icon: 'layout',
-    items: ['Vue 3', 'Pinia', 'Vuetify', 'Tailwind CSS', 'Vite', 'Ionic', 'Angular', 'Avalonia'],
+    items: ['Vue 3', 'Pinia', 'Vuetify', 'Tailwind CSS', 'Vite', 'Ionic', 'Angular', 'Capacitor', 'Avalonia'],
   },
   {
     label: { es: 'Datos', en: 'Data' },
@@ -23,12 +23,12 @@ export const stackGroups: { label: { es: string; en: string }; icon: IconName; i
   {
     label: { es: 'Calidad', en: 'Quality' },
     icon: 'flask',
-    items: ['PHPUnit', 'Vitest', 'xUnit', 'Testcontainers', 'PHPStan / Larastan', 'NetArchTest'],
+    items: ['PHPUnit', 'Vitest', 'xUnit', 'Testcontainers', 'Jasmine / Karma', 'PHPStan / Larastan', 'NetArchTest'],
   },
   {
     label: { es: 'Infraestructura', en: 'Infrastructure' },
     icon: 'box',
-    items: ['Docker Compose', 'nginx', 'php-fpm', 'Linux (Ubuntu)', 'systemd', "Let's Encrypt", 'Git / GitHub'],
+    items: ['Docker Compose', 'nginx', 'php-fpm', 'Linux (Ubuntu, Debian)', 'systemd', "Let's Encrypt", 'GitHub Actions', 'Git / GitHub'],
   },
   {
     label: { es: 'Seguridad', en: 'Security' },
